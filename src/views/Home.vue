@@ -40,7 +40,7 @@ import { IonPage, IonContent } from "@ionic/vue/";
           <div></div>
 
           <div v-if="data.isTestimonyMeeting" class="space-after"><span>Testimonies</span></div>
-          <!-- <div v-if="data.isTestimonyMeeting"></div> -->
+          <div v-if="data.isTestimonyMeeting"></div>
 
           <div v-if="data.isPrimaryProgram" class="space-after"><span>Primary Program</span><span>Highline Ward
               Children</span></div>
@@ -110,7 +110,7 @@ import { IonPage, IonContent } from "@ionic/vue/";
                 <!-- <div></div> -->
               </template>
             </template>
-            <br>
+            <!-- <br> -->
 
           </template>
 

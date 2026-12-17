@@ -1,2 +1,2 @@
-export const sundate = "October 18, 2026";
-export const isDecember = false;
+export const sundate = "December 20, 2026";
+export const isDecember = true;

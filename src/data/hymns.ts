@@ -381,10 +381,13 @@ hymns[1051] = "This Day Is a Good Day, Lord";
 hymns[1061] = "Love Will Bless Our Home";
 hymns[1065] = "Isaiah Said";
 hymns[1070] = "The Miracle";
+hymns[1203] = "What Child Is This?";
+hymns[1204] = "Star Bright";
 hymns[1205] = "Let Easter Anthems Ring";
 hymns[1207] = "Still, Still, Still";
+hymns[1208] = "Go Tell It on the Mountain";
 
-const unavailable = [86, 124, 219];
+// const unavailable = [86, 124, 219];
 const updatedUrls = [
     { hymno: 173, url: 'while-of-these-emblems-we-partake-saul' },
     { hymno: 174, url: 'while-of-these-emblems-we-partake-aeolian' },
@@ -416,19 +419,22 @@ const updatedUrls = [
     { hymno: 1061, url: 'love-will-bless-our-home' },
     { hymno: 1065, url: 'isaiah-said' },
     { hymno: 1070, url: 'the-miracle' },
+    { hymno: 1203, url: 'what-child-is-this' },
+    { hymno: 1204, url: 'star-bright' },
     { hymno: 1205, url: 'let-easter-anthems-ring' },
     { hymno: 1207, url: 'still-still-still' },
+    { hymno: 1208, url: 'go-tell-it-on-the-mountain' },
 ];
 
-const getURL = (hymno: number) => (unavailable.includes(hymno) ? undefined 
-    : updatedUrls.find(h => h.hymno === hymno)?.url
-    ?? hymns[hymno].toLowerCase().replaceAll(' ', '-').replace(/[^a-z-]/g, ''));
+const getURL = (hymno: number) => //unavailable.includes(hymno) ? undefined :
+    updatedUrls.find(h => h.hymno === hymno)?.url
+    ?? hymns[hymno].toLowerCase().replaceAll(' ', '-').replace(/[^a-z-]/g, '');
 
 export const getHymn = (hymno: number) => {
     return {
         hymno, 
         title: hymns[hymno].replace(/[\\*]/g, ''),
         url: getURL(hymno),
-        notSetup: unavailable.includes(hymno)
+        // notSetup: unavailable.includes(hymno)
     }
 };
